@@ -529,6 +529,9 @@ export class AScene extends AEntity {
       if (rendererAttr.multiviewStereo) {
         rendererConfig.multiviewStereo = rendererAttr.multiviewStereo === 'true';
       }
+      if (rendererAttr.forceWebGL) {
+        rendererConfig.forceWebGL = rendererAttr.forceWebGL === 'true';
+      }
 
       this.maxCanvasSize = {
         width: rendererAttr.maxCanvasWidth
